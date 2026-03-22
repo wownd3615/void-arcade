@@ -1,0 +1,6 @@
+.firebase/
+node_modules/
+.bkit/
+*.zip
+.DS_Store
+Thumbs.db
